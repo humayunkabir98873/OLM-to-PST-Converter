@@ -1,0 +1,5 @@
+{
+  "name": "OLM to PST Smart Converter",
+  "description": "A professional tool to convert Outlook for Mac (.olm) files to Windows Outlook (.pst) format, featuring AI-powered conversion summaries.",
+  "requestFramePermissions": []
+}
